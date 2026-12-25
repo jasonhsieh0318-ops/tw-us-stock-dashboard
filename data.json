@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 09:14:37",
+  "updated_at": "2026-12-25 13:26:18",
   "twse_updated_at": "2026-12-25 01:08:39",
   "global_updated_at": "2026-12-25 09:14:37",
-  "futures_updated_at": "2026-12-25 07:59:36",
+  "futures_updated_at": "2026-12-25 13:26:18",
   "twse_date": "2026-12-24",
   "twse_date_raw": "20261224",
   "available_dates": [
@@ -24956,24 +24956,14 @@
         "change_pct": 0.4,
         "daily_bars": [
           {
-            "date": "2026-10-01",
-            "open": 97.66,
-            "high": 103.96,
-            "low": 96.55,
-            "close": 102.31,
-            "volume": 477483,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-02",
             "open": 102.47,
             "high": 103.04,
             "low": 98.4,
             "close": 102.25,
             "volume": 415371,
-            "change": -0.06,
-            "change_pct": -0.06
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-05",
@@ -26362,24 +26352,14 @@
         "change_pct": 1.63,
         "daily_bars": [
           {
-            "date": "2026-09-30",
-            "open": 30657.25,
-            "high": 30906.0,
-            "low": 30512.25,
-            "close": 30698.75,
-            "volume": 610055,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-01",
             "open": 30707.0,
             "high": 31151.5,
             "low": 30529.25,
             "close": 30760.5,
             "volume": 795240,
-            "change": 61.75,
-            "change_pct": 0.2
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -26767,7 +26747,7 @@
             "high": 26350.75,
             "low": 25027.5,
             "close": 26100.25,
-            "volume": 1124020,
+            "volume": 0,
             "change": -175.5,
             "change_pct": -0.67
           },
@@ -26933,14 +26913,6 @@
           }
         ],
         "intraday_bars": [
-          {
-            "time": "12/22 13:00",
-            "open": 27648.5,
-            "high": 27724.5,
-            "low": 27648.25,
-            "close": 27721.25,
-            "volume": 14746
-          },
           {
             "time": "12/22 13:30",
             "open": 27721.0,
@@ -27700,6 +27672,14 @@
             "low": 28246.5,
             "close": 28246.5,
             "volume": 1
+          },
+          {
+            "time": "12/24 21:00",
+            "open": 28246.5,
+            "high": 28246.5,
+            "low": 28246.5,
+            "close": 28246.5,
+            "volume": 2
           }
         ],
         "recent_5d": [
@@ -64677,24 +64657,14 @@
         "change_pct": 0.66,
         "daily_bars": [
           {
-            "date": "2026-10-01",
-            "open": 97.66,
-            "high": 103.96,
-            "low": 96.55,
-            "close": 102.31,
-            "volume": 477483,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-02",
             "open": 102.47,
             "high": 103.04,
             "low": 98.4,
             "close": 102.25,
             "volume": 415371,
-            "change": -0.06,
-            "change_pct": -0.06
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-05",
@@ -66093,24 +66063,14 @@
         "change_pct": 0.21,
         "daily_bars": [
           {
-            "date": "2026-09-30",
-            "open": 30657.25,
-            "high": 30906.0,
-            "low": 30512.25,
-            "close": 30698.75,
-            "volume": 610055,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-01",
             "open": 30707.0,
             "high": 31151.5,
             "low": 30529.25,
             "close": 30760.5,
             "volume": 795240,
-            "change": 61.75,
-            "change_pct": 0.2
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -66498,7 +66458,7 @@
             "high": 26350.75,
             "low": 25027.5,
             "close": 26100.25,
-            "volume": 1124020,
+            "volume": 0,
             "change": -175.5,
             "change_pct": -0.67
           },
@@ -66674,14 +66634,6 @@
           }
         ],
         "intraday_bars": [
-          {
-            "time": "12/22 13:00",
-            "open": 27648.5,
-            "high": 27724.5,
-            "low": 27648.25,
-            "close": 27721.25,
-            "volume": 14746
-          },
           {
             "time": "12/22 13:30",
             "open": 27721.0,
@@ -67441,6 +67393,14 @@
             "low": 28246.5,
             "close": 28246.5,
             "volume": 1
+          },
+          {
+            "time": "12/24 21:00",
+            "open": 28246.5,
+            "high": 28246.5,
+            "low": 28246.5,
+            "close": 28246.5,
+            "volume": 2
           }
         ],
         "recent_5d": [
@@ -102354,24 +102314,14 @@
         "change_pct": 3.63,
         "daily_bars": [
           {
-            "date": "2026-10-01",
-            "open": 97.66,
-            "high": 103.96,
-            "low": 96.55,
-            "close": 102.31,
-            "volume": 477483,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-02",
             "open": 102.47,
             "high": 103.04,
             "low": 98.4,
             "close": 102.25,
             "volume": 415371,
-            "change": -0.06,
-            "change_pct": -0.06
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-05",
@@ -103196,24 +103146,14 @@
         "change_pct": -1.29,
         "daily_bars": [
           {
-            "date": "2026-09-30",
-            "open": 30657.25,
-            "high": 30906.0,
-            "low": 30512.25,
-            "close": 30698.75,
-            "volume": 610055,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-01",
             "open": 30707.0,
             "high": 31151.5,
             "low": 30529.25,
             "close": 30760.5,
             "volume": 795240,
-            "change": 61.75,
-            "change_pct": 0.2
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -103601,7 +103541,7 @@
             "high": 26350.75,
             "low": 25027.5,
             "close": 26100.25,
-            "volume": 1124020,
+            "volume": 0,
             "change": -175.5,
             "change_pct": -0.67
           },
@@ -103787,14 +103727,6 @@
           }
         ],
         "intraday_bars": [
-          {
-            "time": "12/22 13:00",
-            "open": 27648.5,
-            "high": 27724.5,
-            "low": 27648.25,
-            "close": 27721.25,
-            "volume": 14746
-          },
           {
             "time": "12/22 13:30",
             "open": 27721.0,
@@ -137988,24 +137920,14 @@
         "change_pct": -3.46,
         "daily_bars": [
           {
-            "date": "2026-10-01",
-            "open": 97.66,
-            "high": 103.96,
-            "low": 96.55,
-            "close": 102.31,
-            "volume": 477483,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-02",
             "open": 102.47,
             "high": 103.04,
             "low": 98.4,
             "close": 102.25,
             "volume": 415371,
-            "change": -0.06,
-            "change_pct": -0.06
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-05",
@@ -139192,24 +139114,14 @@
         "change_pct": 1.18,
         "daily_bars": [
           {
-            "date": "2026-09-30",
-            "open": 30657.25,
-            "high": 30906.0,
-            "low": 30512.25,
-            "close": 30698.75,
-            "volume": 610055,
-            "change": 0.0,
-            "change_pct": 0.0
-          },
-          {
             "date": "2026-10-01",
             "open": 30707.0,
             "high": 31151.5,
             "low": 30529.25,
             "close": 30760.5,
             "volume": 795240,
-            "change": 61.75,
-            "change_pct": 0.2
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -139597,7 +139509,7 @@
             "high": 26350.75,
             "low": 25027.5,
             "close": 26100.25,
-            "volume": 1124020,
+            "volume": 0,
             "change": -175.5,
             "change_pct": -0.67
           },
@@ -139793,14 +139705,6 @@
           }
         ],
         "intraday_bars": [
-          {
-            "time": "12/22 13:00",
-            "open": 27648.5,
-            "high": 27724.5,
-            "low": 27648.25,
-            "close": 27721.25,
-            "volume": 14746
-          },
           {
             "time": "12/22 13:30",
             "open": 27721.0,
@@ -176448,14 +176352,14 @@
       "brent": {
         "symbol": "@LCO.1",
         "name": "布蘭特原油期貨 (Brent Crude)",
-        "last": 90.59,
-        "open": 89.84,
+        "last": 90.8,
+        "open": 90.35,
         "high": 90.94,
         "low": 89.45,
-        "volume": 34881,
+        "volume": 76335,
         "date": "2026-12-24",
-        "change": -0.06,
-        "change_pct": -0.07,
+        "change": 0.15,
+        "change_pct": 0.17,
         "daily_bars": [
           {
             "date": "2026-10-02",
@@ -176464,8 +176368,8 @@
             "low": 98.4,
             "close": 102.25,
             "volume": 415371,
-            "change": -0.06,
-            "change_pct": -0.06
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-05",
@@ -177049,13 +176953,13 @@
           },
           {
             "date": "2026-12-24",
-            "open": 89.84,
+            "open": 90.35,
             "high": 90.94,
             "low": 89.45,
-            "close": 90.59,
-            "volume": 34881,
-            "change": -0.06,
-            "change_pct": -0.07
+            "close": 90.8,
+            "volume": 76335,
+            "change": 0.15,
+            "change_pct": 0.17
           }
         ],
         "intraday_bars": [
@@ -177831,13 +177735,13 @@
         "recent_5d": [
           {
             "date": "2026-12-24",
-            "open": 89.84,
+            "open": 90.35,
             "high": 90.94,
             "low": 89.45,
-            "close": 90.59,
-            "volume": 34881,
-            "change": -0.06,
-            "change_pct": -0.07
+            "close": 90.8,
+            "volume": 76335,
+            "change": 0.15,
+            "change_pct": 0.17
           },
           {
             "date": "2026-12-23",
@@ -177884,14 +177788,14 @@
       "nq": {
         "symbol": "@ND.1",
         "name": "小那斯達克期貨 (E-mini Nasdaq-100)",
-        "last": 28246.5,
-        "open": 28153.0,
+        "last": 28272.5,
+        "open": 28215.25,
         "high": 28389.5,
-        "low": 28117.0,
-        "volume": 187270,
+        "low": 28057.75,
+        "volume": 220459,
         "date": "2026-12-24",
-        "change": 104.0,
-        "change_pct": 0.37,
+        "change": 130.0,
+        "change_pct": 0.46,
         "daily_bars": [
           {
             "date": "2026-10-01",
@@ -177900,8 +177804,8 @@
             "low": 30529.25,
             "close": 30760.5,
             "volume": 795240,
-            "change": 61.75,
-            "change_pct": 0.2
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -178289,7 +178193,7 @@
             "high": 26350.75,
             "low": 25027.5,
             "close": 26100.25,
-            "volume": 1124020,
+            "volume": 0,
             "change": -175.5,
             "change_pct": -0.67
           },
@@ -178485,24 +178389,16 @@
           },
           {
             "date": "2026-12-24",
-            "open": 28153.0,
+            "open": 28215.25,
             "high": 28389.5,
-            "low": 28117.0,
-            "close": 28246.5,
-            "volume": 187270,
-            "change": 104.0,
-            "change_pct": 0.37
+            "low": 28057.75,
+            "close": 28272.5,
+            "volume": 220459,
+            "change": 130.0,
+            "change_pct": 0.46
           }
         ],
         "intraday_bars": [
-          {
-            "time": "12/22 13:00",
-            "open": 27648.5,
-            "high": 27724.5,
-            "low": 27648.25,
-            "close": 27721.25,
-            "volume": 14746
-          },
           {
             "time": "12/22 13:30",
             "open": 27721.0,
@@ -179262,18 +179158,26 @@
             "low": 28246.5,
             "close": 28246.5,
             "volume": 1
+          },
+          {
+            "time": "12/24 21:00",
+            "open": 28246.5,
+            "high": 28246.5,
+            "low": 28246.5,
+            "close": 28246.5,
+            "volume": 2
           }
         ],
         "recent_5d": [
           {
             "date": "2026-12-24",
-            "open": 28153.0,
+            "open": 28215.25,
             "high": 28389.5,
-            "low": 28117.0,
-            "close": 28246.5,
-            "volume": 187270,
-            "change": 104.0,
-            "change_pct": 0.37
+            "low": 28057.75,
+            "close": 28272.5,
+            "volume": 220459,
+            "change": 130.0,
+            "change_pct": 0.46
           },
           {
             "date": "2026-12-23",
@@ -216599,14 +216503,14 @@
   "brent": {
     "symbol": "@LCO.1",
     "name": "布蘭特原油期貨 (Brent Crude)",
-    "last": 90.59,
-    "open": 89.84,
+    "last": 90.8,
+    "open": 90.35,
     "high": 90.94,
     "low": 89.45,
-    "volume": 34881,
+    "volume": 76335,
     "date": "2026-12-24",
-    "change": -0.06,
-    "change_pct": -0.07,
+    "change": 0.15,
+    "change_pct": 0.17,
     "daily_bars": [
       {
         "date": "2026-10-02",
@@ -216615,8 +216519,8 @@
         "low": 98.4,
         "close": 102.25,
         "volume": 415371,
-        "change": -0.06,
-        "change_pct": -0.06
+        "change": 0.0,
+        "change_pct": 0.0
       },
       {
         "date": "2026-10-05",
@@ -217200,13 +217104,13 @@
       },
       {
         "date": "2026-12-24",
-        "open": 89.84,
+        "open": 90.35,
         "high": 90.94,
         "low": 89.45,
-        "close": 90.59,
-        "volume": 34881,
-        "change": -0.06,
-        "change_pct": -0.07
+        "close": 90.8,
+        "volume": 76335,
+        "change": 0.15,
+        "change_pct": 0.17
       }
     ],
     "intraday_bars": [
@@ -217982,13 +217886,13 @@
     "recent_5d": [
       {
         "date": "2026-12-24",
-        "open": 89.84,
+        "open": 90.35,
         "high": 90.94,
         "low": 89.45,
-        "close": 90.59,
-        "volume": 34881,
-        "change": -0.06,
-        "change_pct": -0.07
+        "close": 90.8,
+        "volume": 76335,
+        "change": 0.15,
+        "change_pct": 0.17
       },
       {
         "date": "2026-12-23",
@@ -218035,14 +217939,14 @@
   "nq": {
     "symbol": "@ND.1",
     "name": "小那斯達克期貨 (E-mini Nasdaq-100)",
-    "last": 28246.5,
-    "open": 28153.0,
+    "last": 28272.5,
+    "open": 28215.25,
     "high": 28389.5,
-    "low": 28117.0,
-    "volume": 187270,
+    "low": 28057.75,
+    "volume": 220459,
     "date": "2026-12-24",
-    "change": 104.0,
-    "change_pct": 0.37,
+    "change": 130.0,
+    "change_pct": 0.46,
     "daily_bars": [
       {
         "date": "2026-10-01",
@@ -218051,8 +217955,8 @@
         "low": 30529.25,
         "close": 30760.5,
         "volume": 795240,
-        "change": 61.75,
-        "change_pct": 0.2
+        "change": 0.0,
+        "change_pct": 0.0
       },
       {
         "date": "2026-10-02",
@@ -218440,7 +218344,7 @@
         "high": 26350.75,
         "low": 25027.5,
         "close": 26100.25,
-        "volume": 1124020,
+        "volume": 0,
         "change": -175.5,
         "change_pct": -0.67
       },
@@ -218636,24 +218540,16 @@
       },
       {
         "date": "2026-12-24",
-        "open": 28153.0,
+        "open": 28215.25,
         "high": 28389.5,
-        "low": 28117.0,
-        "close": 28246.5,
-        "volume": 187270,
-        "change": 104.0,
-        "change_pct": 0.37
+        "low": 28057.75,
+        "close": 28272.5,
+        "volume": 220459,
+        "change": 130.0,
+        "change_pct": 0.46
       }
     ],
     "intraday_bars": [
-      {
-        "time": "12/22 13:00",
-        "open": 27648.5,
-        "high": 27724.5,
-        "low": 27648.25,
-        "close": 27721.25,
-        "volume": 14746
-      },
       {
         "time": "12/22 13:30",
         "open": 27721.0,
@@ -219413,18 +219309,26 @@
         "low": 28246.5,
         "close": 28246.5,
         "volume": 1
+      },
+      {
+        "time": "12/24 21:00",
+        "open": 28246.5,
+        "high": 28246.5,
+        "low": 28246.5,
+        "close": 28246.5,
+        "volume": 2
       }
     ],
     "recent_5d": [
       {
         "date": "2026-12-24",
-        "open": 28153.0,
+        "open": 28215.25,
         "high": 28389.5,
-        "low": 28117.0,
-        "close": 28246.5,
-        "volume": 187270,
-        "change": 104.0,
-        "change_pct": 0.37
+        "low": 28057.75,
+        "close": 28272.5,
+        "volume": 220459,
+        "change": 130.0,
+        "change_pct": 0.46
       },
       {
         "date": "2026-12-23",
@@ -219490,8 +219394,8 @@
             "low": 50546.54,
             "close": 50926.56,
             "volume": 476448534,
-            "change": 20.51,
-            "change_pct": 0.04
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -220672,8 +220576,8 @@
             "low": 26733.894,
             "close": 26871.595,
             "volume": 1378165091,
-            "change": 10.53,
-            "change_pct": 0.04
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
@@ -223052,8 +222956,8 @@
             "low": 12587.336,
             "close": 12829.0,
             "volume": 0,
-            "change": 200.38,
-            "change_pct": 1.59
+            "change": 0.0,
+            "change_pct": 0.0
           },
           {
             "date": "2026-10-02",
